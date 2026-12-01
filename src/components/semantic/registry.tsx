@@ -189,9 +189,10 @@ const isaacLLMFreeTextQuestion: RegistryEntry = {
     bodyPresenter: ContentValueOrChildrenPresenter,
     footerPresenter: LLMQuestionPresenter,
 };
-// "I have completed this section": students see a checkbox, so there are no choices, answer or hints
+// "I have completed this section": students only see a checkbox with a fixed label, so there is no body, choices, answer or hints
 const isaacCompletionQuestion: RegistryEntry = {
     ...question,
+    bodyPresenter: undefined,
     footerPresenter: undefined,
 };
 const item = {
