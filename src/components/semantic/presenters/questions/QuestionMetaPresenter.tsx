@@ -44,6 +44,8 @@ function changeQuestionType({doc, update, newType}: PresenterProps & {newType: Q
     }
 
     if (newType === "isaacCompletionQuestion") {
+        delete newDoc.children;
+        delete newDoc.value;
         delete newDoc.hints;
     }
 
