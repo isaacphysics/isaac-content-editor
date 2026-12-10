@@ -24,20 +24,21 @@ export function TagsPresenter({doc, update, subjectsOnly}: PresenterProps & {sub
         setFilteredTagList(searchList?.filter(tag => tag.includes(searchString) && !doc.tags?.includes(tag)));
     }, [searchString, searchList, doc.tags]);
 
-    function addTag(tag: string) {
+    function addTag(tag: string, autocomplete = false) {
         if (doc.tags?.includes(tag)) {
             return;
         }
 
-        // Autocomplete if one option remains
+        // On Enter, autocomplete if one option remains (not when a tag was explicitly chosen or created)
         let tagToSet = undefined;
-        if (filteredTagList?.length === 1) {
+        if (autocomplete && filteredTagList?.length === 1) {
             tagToSet = filteredTagList.at(0);
             setSearchString("");
         }
         // Otherwise, if possible select a tag from the available list
         if (filteredTagList?.includes(tag)) {
             tagToSet = tag;
+            setSearchString("");
         }
 
         if (tagToSet || !subjectsOnly) {
@@ -61,7 +62,7 @@ export function TagsPresenter({doc, update, subjectsOnly}: PresenterProps & {sub
 
     function onKeyDown(e: React.KeyboardEvent) {
         if (e.key === "Enter") {
-            addTag(searchString);
+            addTag(searchString, true);
             e.preventDefault();
         }
     }
