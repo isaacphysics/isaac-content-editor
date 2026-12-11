@@ -41,6 +41,10 @@ export interface IsaacCardDeck extends Content {
     cards?: IsaacCard[];
 }
 
+export interface IsaacImageCallout extends Content {
+    image?: Image;
+}
+
 export interface IsaacPod extends Content {
     image?: Image;
     url?: string;

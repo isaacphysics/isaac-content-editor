@@ -1,0 +1,16 @@
+.imageCalloutWrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1em;
+}
+
+.imageCalloutImage {
+    flex: 0 0 auto;
+    max-width: 40%;
+}
+
+.imageCalloutText {
+    flex: 1 1 0;
+    min-width: 0;
+}
