@@ -40,8 +40,10 @@ const defaultBlockTypes = {
         {name: "geogebra", type: "geogebraEmbedding", encoding: "markdown", value: ""}
     ],
     "clearfix": {type: "content", layout: "clearfix", encoding: "markdown", value: ""},
-    "callout": {type: "content", layout: "callout", encoding: "markdown", value: "", subtitle: "regular"},
-    "image callout": {type: "isaacImageCallout", encoding: "markdown", value: "", image: {type: "image", encoding: "markdown", value: ""}},
+    "callout": [
+        {name: "callout", type: "content", layout: "callout", encoding: "markdown", value: "", subtitle: "regular"},
+        {name: "image callout", type: "isaacImageCallout", encoding: "markdown", value: "", image: {type: "image", encoding: "markdown", value: ""}},
+    ],
     "inline region": {type: "isaacInlineRegion", encoding: "markdown", id: generate, children: [], inlineQuestions: []},
     "card deck": {type: "isaacCardDeck", encoding: "markdown", value: ""},
     "code snippet": {
