@@ -1,7 +1,5 @@
 import React from "react";
-
 import { Image, IsaacImageCallout } from "../../../isaac-data-types";
-
 import { PresenterProps } from "../registry";
 import { SemanticDocProp } from "../props/SemanticDocProp";
 import { ContentValueOrChildrenPresenter } from "./ContentValueOrChildrenPresenter";
