@@ -1,16 +1,26 @@
 .imageCalloutWrapper {
     display: flex;
-    flex-direction: row;
-    align-items: flex-start;
-    gap: 1em;
+    flex-direction: column;
+    gap: 1rem;
+
+    .imageCalloutText {
+        margin-bottom: 1rem;
+    }
 }
 
-.imageCalloutImage {
-    flex: 0 0 auto;
-    max-width: 40%;
-}
-
-.imageCalloutText {
-    flex: 1 1 0;
-    min-width: 0;
+@media (min-width: 1080px) {
+    .imageCalloutWrapper {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+    .imageCalloutImage {
+        flex: none;
+        max-width: 40%;
+        margin-bottom: 1rem;
+    }
+    .imageCalloutText {
+        flex: 1;
+        min-width: 0;
+        margin-bottom: 1rem;
+    }
 }
