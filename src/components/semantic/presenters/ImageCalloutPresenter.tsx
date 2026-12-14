@@ -20,7 +20,7 @@ export function ImageCalloutPresenter(props: PresenterProps<IsaacImageCallout>) 
             <SemanticDocProp doc={docWithImage} update={update} prop="image" typeOverride="image" name="Image" />
         </div>
         <div className={styles.imageCalloutText}>
-            <ContentValueOrChildrenPresenter {...props} topLevel />
+            <ContentValueOrChildrenPresenter {...props} />
         </div>
     </div>;
 }
