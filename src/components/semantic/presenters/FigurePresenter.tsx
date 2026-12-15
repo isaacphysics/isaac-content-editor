@@ -239,7 +239,7 @@ export function FigurePresenter(props: PresenterProps<Figure>) {
         </div>}
 
         {/*Set alt text to empty string for decorative images*/}
-        <Form.Label>
+        <Form.Label className="d-flex">
             <Form.Check
                 checked={doc.decorative ?? false}
                 onChange={(e) => {
