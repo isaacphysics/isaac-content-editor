@@ -38,7 +38,6 @@ export function TagsPresenter({doc, update, subjectsOnly}: PresenterProps & {sub
         // Otherwise, if possible select a tag from the available list
         if (filteredTagList?.includes(tag)) {
             tagToSet = tag;
-            setSearchString("");
         }
 
         if (tagToSet || !subjectsOnly) {
