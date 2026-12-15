@@ -29,6 +29,7 @@ import {
 import styles from "./styles/semantic.module.css";
 import {ListChildrenPresenter} from "./presenters/ListChildrenPresenter";
 import {CalloutPresenter} from "./presenters/CalloutPresenter";
+import {ImageCalloutPresenter} from "./presenters/ImageCalloutPresenter";
 import { SidebarEntryPresenter, SidebarPresenter } from "./presenters/SidebarPresenters";
 import { DesmosEmbeddingPresenter } from "./presenters/DesmosEmbeddingPresenter";
 import { GeogebraEmbeddingPresenter } from "./presenters/GeogebraEmbeddingPresenter";
@@ -82,6 +83,7 @@ export type ContentType =
     | "isaacPod"
     | "isaacCard"
     | "isaacCardDeck"
+    | "isaacImageCallout"
     | "isaacWildcard"
     | "item"
     | "parsonsItem"
@@ -266,6 +268,10 @@ const isaacCardDeck: RegistryEntry = {
     name: "Card Deck",
     bodyPresenter: CardDeckPresenter,
 };
+const isaacImageCallout: RegistryEntry = {
+    name: "Image Callout",
+    bodyPresenter: ImageCalloutPresenter,
+};
 const isaacInlineRegion: RegistryEntry = {
     name: "Inline Region",
     bodyPresenter: InlineRegionPresenter,
@@ -443,6 +449,7 @@ export const REGISTRY: Record<ContentType, RegistryEntry> = {
     isaacPod,
     isaacCard,
     isaacCardDeck,
+    isaacImageCallout,
 };
 
 const unknown: RegistryEntry = {

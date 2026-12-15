@@ -239,26 +239,27 @@ export function FigurePresenter(props: PresenterProps<Figure>) {
         </div>}
 
         {/*Set alt text to empty string for decorative images*/}
-        <Form.Check
-            id="decorative-figure"
-            checked={doc.decorative ?? false}
-            label="Decorative (sets empty alt text)"
-            onChange={(e) => {
-                if (e.target.checked) {
-                    update({
-                        ...doc,
-                        decorative: true,
-                        altText: "",
-                    });
-                } else {
-                    update({
-                        ...doc,
-                        decorative: false,
-                        altText: doc.altText === "" ? undefined : doc.altText,
-                    });
-                }
-            }}
-            className="me-1"
-        />
+        <Form.Label className="d-flex">
+            <Form.Check
+                checked={doc.decorative ?? false}
+                onChange={(e) => {
+                    if (e.target.checked) {
+                        update({
+                            ...doc,
+                            decorative: true,
+                            altText: "",
+                        });
+                    } else {
+                        update({
+                            ...doc,
+                            decorative: false,
+                            altText: doc.altText === "" ? undefined : doc.altText,
+                        });
+                    }
+                }}
+                className="me-1"
+            />
+            Decorative (sets empty alt text)
+        </Form.Label>
     </>;
 }
